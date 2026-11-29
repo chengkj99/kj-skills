@@ -29,10 +29,12 @@
     "sync:claude": "bash sync-claude-skills.sh",
     "sync:codex": "bash sync-codex-skills.sh",
     "sync:cursor": "bash sync-cursor-skills.sh",
-    "sync:all": "bash sync-claude-skills.sh && bash sync-codex-skills.sh && bash sync-cursor-skills.sh",
+    "sync:antigravity": "bash sync-antigravity-skills.sh",
+    "sync:all": "bash sync-claude-skills.sh && bash sync-codex-skills.sh && bash sync-cursor-skills.sh && bash sync-antigravity-skills.sh",
     "sync:one:claude": "bash sync-claude-skills.sh",
     "sync:one:codex": "bash sync-codex-skills.sh",
-    "sync:one:cursor": "bash sync-cursor-skills.sh"
+    "sync:one:cursor": "bash sync-cursor-skills.sh",
+    "sync:one:antigravity": "bash sync-antigravity-skills.sh"
   },
   "license": "MIT"
 }
