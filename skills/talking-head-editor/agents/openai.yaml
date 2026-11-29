@@ -1,0 +1,6 @@
+interface:
+  display_name: "口播与长分享剪辑"
+  short_description: "先分析素材和剪辑方案，再完成本地口播剪辑、可校对字幕与个人品牌包装"
+  default_prompt: "使用 $talking-head-editor 分析这份视频，提出剪辑方案，并按确认范围制作带字幕和品牌包装的成片。"
+policy:
+  allow_implicit_invocation: true

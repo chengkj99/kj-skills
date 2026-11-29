@@ -16,6 +16,7 @@ Claude / Cursor / Codex **Agent Skills** 集合：AI 编程内容创作全链路
 | [skills/content-illustrator](skills/content-illustrator/SKILL.md) | 内容插图工具（三模式）：① 文字描述 → SVG；② 分析文章识别「看图比看字快」的位置并自动生成插图；③ 批量补全课程文件中的 `[流程图]`/`[对比图]` 占位符 |
 | [skills/course-scraper](skills/course-scraper/SKILL.md) | 课程抓取 & 双语翻译：登录在线课程平台，抓取所有课时存为 Markdown，翻译成中英对照格式 |
 | [skills/content-creator](skills/content-creator/SKILL.md) | 长文 / 短视频 / 小红书等工作流（含 A/B/C/D/E/F 六条分支） |
+| [skills/talking-head-editor](skills/talking-head-editor/SKILL.md) | 本地口播与长分享剪辑：分析拆条、字幕校对、品牌包装、版本化导出与验证 |
 | [skills/research-backed-content-loop](skills/research-backed-content-loop/SKILL.md) | 研究驱动内容闭环总控：真实问题 → 已有内容检查 → 用户与证据调研 → 成稿 → 证据配图 → 双视角评审 → 沉淀决策 → 下一篇 |
 | [skills/phenomenon-insight](skills/phenomenon-insight/SKILL.md) | 现象本质洞察：把真实事件/困惑拆成隐含假设、机制、反常识判断和内容观点 |
 | [skills/local-stt-transcription](skills/local-stt-transcription/SKILL.md) | 本地视频/音频转最终校对文字稿：调用 jianchang512/stt，默认 medium + 术语校对润色，高精度 large-v3 + 校对 |
